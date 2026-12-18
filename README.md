@@ -67,6 +67,6 @@
 
 [![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/yohji8088?utm_campaign=social_share&utm_medium=social&utm_content=profile&cardVersion=c37dd1d19cb6&utm_source=copy&share_date=2026-12-18&sharerId=67225c2b2d483d5fcbf1341b)
 [![Hack The Box](https://img.shields.io/badge/Hack_The_Box-111927?style=for-the-badge&logo=hackthebox&logoColor=9FEF00)](https://app.hackthebox.com/profile/YOUR_ID)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_HANDLE)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yohji-yuan-870673383/)
 
 <sub>🛑 All offensive security work is done only in authorized environments, labs and CTF infrastructure.</sub>
