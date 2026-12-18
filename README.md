@@ -1,46 +1,72 @@
-<!-- 1. HEADER BANNER -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=777BB4&height=200&section=header&text=Goodday%20I%20am%20Yohji%20Ng&fontSize=40&fontColor=ffffff" alt="Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=777BB4&height=200&section=header&text=Good%20day,%20I'm%20Yohji%20Ng&fontSize=40&fontColor=ffffff&animation=fadeIn" alt="Banner" />
 </p>
 
-# I'm a Student that is into **Cybersecurity, Exploiting, Web Development, and CTF**
+<h3 align="center">IT Student · Full-Stack Developer · Offensive Security & CTF Player</h3>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&color=777BB4&style=flat-square&label=Profile+Views" alt="Profile views" />
+</p>
 
 ---
 
-### 🚀 Introduction
+### 👋 About Me
 
-I am a motivated IT student who is extremely passionate about full-stack web development and exploring the fields of cybersecurity and offensive security penetration testing. I love tackling complex architecture challenges and analyzing systems from both a defensive and offensive perspective.
-
----
-## 🛠️ Technical Arsenal
-
-### 💻 Development & Web Architecture
-Building robust, scalable applications from the ground up.
-* **Languages:** ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
-* **Frameworks:** ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-* **Data Storage:** ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-
-### 💀 Offensive Security & CTFs
-Analyzing targets, pivoting networks, and investigating software vulnerabilities.
-* **Platforms:** ![Kali Linux](https://img.shields.io/badge/Kali%20Linux-557C94?style=flat-square&logo=kali-linux&logoColor=white) ![Arch Linux](https://img.shields.io/badge/Arch%20Linux-1793D1?style=flat-square&logo=arch-linux&logoColor=white)
-* **Interception & Exploitation:** ![Burp Suite](https://img.shields.io/badge/Burp%20Suite-FF6600?style=flat-square&logo=portswigger&logoColor=white) ![Metasploit](https://img.shields.io/badge/Metasploit-000000?style=flat-square&logo=metasploit&logoColor=white)
+- 🎓 IT student who builds full-stack web apps and also likes breaking them
+- 🔐 I look at systems from both sides: **secure design** when building, **exploitation** when attacking
+- 🏴 I play CTFs: **Web Exploitation**, **Cryptography** and **Reverse Engineering**
+- 🧠 Currently learning: **binary exploitation**, memory internals and custom shellcode
 
 ---
 
-## 🎯 Current Focus & Core Interests
+### 🛠️ Tech Stack
 
-> 🛑 **Disclaimer:** All offensive security knowledge is applied strictly within authorized environments, labs, and CTF infrastructures.
+**Development**
 
-* 🖥️ **Exploit Development:** Breaking down binary operations, understanding memory structures, and writing custom shellcode.
-* 🏴 **CTF :** Active participant focuses on Web Exploitation, Cryptography, and Reverse Engineering.
-* 🔒 **Secure Coding:** Implementing robust backend logic to actively mitigate OWASP Top 10 vulnerabilities during the development phase.
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+
+**Offensive Security**
+
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
+![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=archlinux&logoColor=white)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
+![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white)
+
+---
+
+### 🎯 Current Focus
+
+| Area | What I'm doing |
+|------|----------------|
+| 💥 Exploit Dev | Binary internals, stack/heap memory layout, writing shellcode |
+| 🏴 CTF | Web exploitation, crypto, reverse engineering |
+| 🔒 Secure Coding | Building Laravel/React backends that defend against the OWASP Top 10 |
+
+<!-- TODO: link your best repos/writeups, or delete this section -->
+### 📌 Featured
+
+- 🔗 [**Project name**](https://github.com/YOUR_USERNAME/repo): one-line description
+- 📝 [**CTF writeups**](https://github.com/YOUR_USERNAME/ctf-writeups): solutions and notes from past events
 
 ---
 
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub Streak Stats" />
+  <img src="https://streak-stats.demolab.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
 ---
+
+<!-- TODO: fill in or remove -->
+### 📫 Find Me
+
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/YOUR_HANDLE)
+[![Hack The Box](https://img.shields.io/badge/Hack_The_Box-111927?style=for-the-badge&logo=hackthebox&logoColor=9FEF00)](https://app.hackthebox.com/profile/YOUR_ID)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_HANDLE)
+
+<sub>🛑 All offensive security work is done only in authorized environments, labs and CTF infrastructure.</sub>
